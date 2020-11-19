@@ -1,4 +1,4 @@
-1. Create or edit a view configuration
+These configurations can be accessed by creating a new view configuration or pressing "Edit" on an existing one.<br>
 All changes become active, once the profile has been saved and activated (Use button)
 
 # Selecting an Element
