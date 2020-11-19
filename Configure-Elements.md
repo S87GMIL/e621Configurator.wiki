@@ -50,7 +50,7 @@ It is also possible to select an element by pressing "Select" next to the input 
 # Create custom set groups in the "Add to set" dialog (Only works for post view configurations)
 1. Expand the "Custom Set Selection Groups" section by pressing "show"
 2. Enter a title for the new set group
-3. Enter a set selector with which, sets are assigned to the created group, this set selector can contain wild cards in the form of "*". <br>
+3. Enter a set selector with which, sets are assigned to the created group, this set selector can contain wild cards in the form of "\*". <br>
 Sets are selected using their display name, this means that the selector "\*Avian*", will match all sets containing the word "avian"
 4. Enter specific set names, these names have to match the set name exactly (not case-sensitive) and are separated by commas. This can be used in conjunction with the wild card set selector
 5. Specify the position at which this new group is supposed to be placed in the "add to set" dropdown
